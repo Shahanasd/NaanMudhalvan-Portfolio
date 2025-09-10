@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shahana N - Resume Portfolio</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f2f5;
+      color: #333;
+      line-height: 1.5;
+      padding: 20px;
+    }
+
+    .resume-container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #fff;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    /* Header with blue background */
+    .header {
+      background-color: #004080;
+      color: white;
+      padding: 30px 40px;
+      text-align: center;
+      letter-spacing: 2px;
+    }
+
+    .header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 5px;
+      font-weight: 700;
+    }
+
+    .header p {
+      font-size: 1.1rem;
+      font-weight: 300;
+      letter-spacing: 1px;
+    }
+
+    /* Contact info bar with grey background */
+    .contact-bar {
+      background-color: #d9d9d9;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 15px 20px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #004080;
+      flex-wrap: wrap;
+    }
+
+    .contact-bar a {
+      color: #004080;
+      text-decoration: none;
+    }
+
+    /* Section styles */
+    section {
+      padding: 25px 40px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    section:last-child {
+      border-bottom: none;
+    }
+
+    /* Section headings with blue background and white text */
+    section h2 {
+      background-color: #004080;
+      color: white;
+      padding: 10px 15px;
+      font-size: 1.6rem;
+      margin-bottom: 20px;
+      border-radius: 4px;
+      letter-spacing: 1.2px;
+    }
+
+    /* Subheadings inside sections */
+    section h3 {
+      color: #004080;
+      margin-bottom: 12px;
+      font-weight: 600;
+      font-size: 1.2rem;
+    }
+
+    /* Lists styling */
+    ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+      font-size: 1rem;
+      color: #222;
+    }
+
+    /* Education items */
+    .education-item {
+      margin-bottom: 20px;
+    }
+
+    .education-item strong {
+      font-size: 1.1rem;
+      color: #004080;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .education-item span {
+      font-size: 0.95rem;
+      color: #555;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    /* Skills and languages as pill style */
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .pill-list li {
+      background-color: #cce0ff;
+      color: #004080;
+      padding: 8px 18px;
+      border-radius: 20px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      box-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+    }
+
+    /* Career objective paragraph */
+    .career-objective p {
+      font-size: 1rem;
+      max-width: 850px;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Responsive */
+    @media (max-width: 700px) {
+      .contact-bar {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+      }
+
+      section {
+        padding: 20px 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="resume-container">
+    <!-- Header -->
+    <header class="header">
+      <h1>SHAHANA N</h1>
+      <p>B. SC. COMPUTER SCIENCE</p>
+    </header>
+
+    <!-- Contact Info -->
+    <div class="contact-bar">
+      <div>Email: <a href="mailto:shahananirmal@gmail.com">shahananirmal@gmail.com</a></div>
+      <div>Phone: <a href="tel:+916374198145">+91 63741 98145</a></div>
+      <div>Location: 3, Erode, 638 452</div>
+    </div>
+
+    <!-- Career Objective -->
+    <section class="career-objective">
+      <h2>CAREER OBJECTIVE</h2>
+      <p>
+        Looking for a challenging role in a reputable organization to utilize my technical, database, and management skills for the growth of the organization as well as to enhance my knowledge about new and emerging trends in the IT sector.
+      </p>
+    </section>
+
+    <!-- Educational Qualification -->
+    <section class="education">
+      <h2>EDUCATIONAL QUALIFICATION</h2>
+
+      <div class="education-item">
+        <strong>VET INSTITUTE OF ARTS AND SCIENCE, ERODE</strong>
+        <span>B. SC. COMPUTER SCIENCE, Bharathiar University</span>
+        <span>2024 - 2027</span>
+        <span>Overall Percentage - 82.4%</span>
+      </div>
+
+      <div class="education-item">
+        <strong>CKK Matriculation Higher Secondary School For Girls, Gobi</strong>
+        <span>2023 - 2024</span>
+        <span>Overall Percentage - 86%</span>
+      </div>
+
+      <div class="education-item">
+        <strong>CKK Matriculation Higher Secondary School For Girls, Gobi</strong>
+        <span>2021 - 2022</span>
+        <span>Overall Percentage - 84%</span>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills">
+      <h2>SKILLS</h2>
+
+      <h3>Technical Skills & Areas of Interest</h3>
+      <ul class="pill-list">
+        <li>Internet of Things (IoT)</li>
+        <li>Software Development</li>
+        <li>C</li>
+        <li>C++</li>
+        <li>Python</li>
+        <li>Java</li>
+      </ul>
+
+      <h3>Soft Skills</h3>
+      <ul class="pill-list">
+        <li>Communication Skill</li>
+        <li>Organising and Planning</li>
+        <li>Time Management and Adaptability</li>
+      </ul>
+
+      <h3>Languages</h3>
+      <ul class="pill-list">
+        <li>Tamil</li>
+        <li>English</li>
+        <li>Hindi (Read, Write)</li>
+        <li>Telugu (Speak Only)</li>
+      </ul>
+    </section>
+
+    <!-- Trainings & Certifications -->
+    <section class="certifications">
+      <h2>TRAININGS & CERTIFICATIONS</h2>
+      <ul>
+        <li>C for Beginners - Great Learning - Nov 6</li>
+        <li>Smart English Basics for Professional - Great Learning - Oct 28</li>
+        <li>Python Programming - MSME - 7 Days</li>
+        <li>Java Full Stack Development - Our Kadai Technology - 15 Days</li>
+        <li>Certificate: Artificial Intelligence Tools in IT</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
